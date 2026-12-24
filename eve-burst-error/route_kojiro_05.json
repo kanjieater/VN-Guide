@@ -13,15 +13,15 @@
   },
   {
     "simpleJp": "見る・調べる",
-    "jpGuide1": "見る・調べる→モニター×２",
+    "jpGuide1": "（第一ガイドに記載なし）",
     "jpGuide2": "見る・調べる\nモニター",
     "enGuide": ""
   },
   {
     "simpleJp": "モニター",
-    "jpGuide1": "見る・調べる→モニター×２",
+    "jpGuide1": "（第一ガイドに記載なし）",
     "jpGuide2": "見る・調べる\nモニター",
-    "enGuide": ""
+    "enGuide": "Set B inspects モニター once here and once more at the start of kojiro_06 before entering 242BA3 (Set A and the pro-botti R guide omit モニター here and inspect モニター ×2 in kojiro_06 instead)."
   },
   {
     "simpleJp": "まりな編にサイトチェンジ",

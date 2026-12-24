@@ -47,7 +47,7 @@
     {
       "id": "marina_03",
       "title": "まりな編（区間3）",
-      "reviewed": true,
+      "reviewed": false,
       "portrait": "https://t.vndb.org/ch/39/44339.jpg"
     },
     {
@@ -59,7 +59,7 @@
     {
       "id": "kojiro_04",
       "title": "小次郎編（区間4）",
-      "reviewed": true,
+      "reviewed": false,
       "portrait": "https://t.vndb.org/ch/61/131761.jpg"
     },
     {
@@ -71,7 +71,7 @@
     {
       "id": "kojiro_05",
       "title": "小次郎編（区間5）",
-      "reviewed": true,
+      "reviewed": false,
       "portrait": "https://t.vndb.org/ch/61/131761.jpg"
     },
     {
@@ -83,7 +83,7 @@
     {
       "id": "kojiro_06",
       "title": "小次郎編（区間6）",
-      "reviewed": true,
+      "reviewed": false,
       "portrait": "https://t.vndb.org/ch/61/131761.jpg"
     },
     {
@@ -144,13 +144,19 @@
       "set": "B"
     },
     {
+      "url": "https://pro-botti.com/eve-burst-error-r-strategy/",
+      "title": "【非公式】『EVE burst error R』完全攻略ガイド — プロぼっち。",
+      "language": "ja",
+      "notes": "Independently authored complete command-level walkthrough explicitly written for PS Vita / Nintendo Switch EVE burst error R (published 2023-11-08, updated 2025-03-09). Directly inspected on 2026-12-24 across Sections ⑦–⑭ (December 6 terminal hacking sequence). Independently corroborates both Set B's R-specific counts (御堂の個人情報×2 in Kojiro Section ⑨ and Marina Section ⑩; 2-4-2-B-A-3 keypad entry in Section ⑬) AND Set A's mandatory 戻る exits after 検索を終了する in Marina Section ⑧ (marina_03) and Kojiro Section ⑨ (kojiro_04), resolving two Set-B typos/omissions in Parts 11 and 12. Kept alongside Set A and Set B without re-mapping Set A/B quote fields across the 21 route files."
+    },
+    {
       "url": "https://gameline.jp/eve1/",
       "title": "EVE burst error攻略サイト | EVE1 - ゲームライン",
       "language": "ja",
-      "notes": "Supplementary Japanese walkthrough, not a replacement for independent Set A/B. On 2026-10-16 the index and seven dated walkthrough pages (12/2, 12/3, 12/4, 12/5, 12/6, 12/7, 12/9) were directly reachable; the previously observed 503 failures no longer apply. The index explicitly claims remaster EVE burst error R compatibility and lists Switch among platforms. The 12/3 Kojiro action chronology and 12/4 sections were directly inspected; 12/3 corroborates a single later visit to 孔の家, without the previously removed duplicate sequence. Independence from other older-release guides and full R/Switch parity are not established, so this remains supplemental and does not replace Set A/B source lanes."
+      "notes": "Supplementary Japanese walkthrough, not a replacement for independent Set A/B. On 2026-10-16 the index and seven dated walkthrough pages (12/2, 12/3, 12/4, 12/5, 12/6, 12/7, 12/9) were directly reachable; the previously observed 503 failures no longer apply. The index explicitly claims remaster EVE burst error R compatibility and lists Switch among platforms. The 12/3 Kojiro action chronology, 12/4 sections, and 12/6 terminal sequence (dec-6th/) were directly inspected; 12/3 corroborates a single later visit to 孔の家, and 12/6 corroborates 検索を終了する → 戻る in both Marina and Kojiro database exits. Independence from other older-release guides and full R/Switch parity are not established, so this remains supplemental and does not replace Set A/B source lanes."
     }
   ],
-  "generated_at": "2026-10-22T00:19:58.333Z",
+  "generated_at": "2026-12-24T23:10:00Z",
   "guide_target": {
     "label": "EVE burst error R（Nintendo Switch ダウンロード版）",
     "platform": "Nintendo Switch",

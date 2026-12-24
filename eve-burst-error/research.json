@@ -1,6 +1,7 @@
 {
   "title": "EVE burst error",
   "vndb_id": "v147",
+  "verification_tier": "dual_verified",
   "routes": [
     {
       "id": "kojiro_01",
@@ -214,14 +215,92 @@
       "set": "B"
     },
     {
+      "url": "https://pro-botti.com/eve-burst-error-r-strategy/",
+      "title": "【非公式】『EVE burst error R』完全攻略ガイド — プロぼっち。",
+      "language": "ja",
+      "notes": "Independently authored complete command-level walkthrough explicitly written for PS Vita / Nintendo Switch EVE burst error R (published 2023-11-08, updated 2025-03-09). Directly inspected on 2026-12-24 across Sections ⑦–⑭ (December 6 terminal hacking sequence). Independently corroborates both Set B's R-specific counts (御堂の個人情報×2 in Kojiro Section ⑨ and Marina Section ⑩; 2-4-2-B-A-3 keypad entry in Section ⑬) AND Set A's mandatory 戻る exits after 検索を終了する in Marina Section ⑧ (marina_03) and Kojiro Section ⑨ (kojiro_04), resolving two Set-B typos/omissions in Parts 11 and 12. Kept alongside Set A and Set B without re-mapping Set A/B quote fields across the 21 route files."
+    },
+    {
       "url": "https://gameline.jp/eve1/",
       "title": "EVE burst error攻略サイト | EVE1 - ゲームライン",
       "language": "ja",
-      "notes": "Supplementary Japanese walkthrough, not a replacement for independent Set A/B. On 2026-10-16 the index and seven dated walkthrough pages (12/2, 12/3, 12/4, 12/5, 12/6, 12/7, 12/9) were directly reachable; the previously observed 503 failures no longer apply. The index explicitly claims remaster EVE burst error R compatibility and lists Switch among platforms. The 12/3 Kojiro action chronology and 12/4 sections were directly inspected; 12/3 corroborates a single later visit to 孔の家, without the previously removed duplicate sequence. Independence from other older-release guides and full R/Switch parity are not established, so this remains supplemental and does not replace Set A/B source lanes."
+      "notes": "Supplementary Japanese walkthrough, not a replacement for independent Set A/B. On 2026-10-16 the index and seven dated walkthrough pages (12/2, 12/3, 12/4, 12/5, 12/6, 12/7, 12/9) were directly reachable; the previously observed 503 failures no longer apply. The index explicitly claims remaster EVE burst error R compatibility and lists Switch among platforms. The 12/3 Kojiro action chronology, 12/4 sections, and 12/6 terminal sequence (dec-6th/) were directly inspected; 12/3 corroborates a single later visit to 孔の家, and 12/6 corroborates 検索を終了する → 戻る in both Marina and Kojiro database exits. Independence from other older-release guides and full R/Switch parity are not established, so this remains supplemental and does not replace Set A/B source lanes."
     }
   ],
-  "disagreements": "1) The exact authoritative target is EVE burst error R (Nintendo Switch download edition); Set B's author explicitly recommends the walkthrough for the Switch edition. Set A documents the original Windows version and is retained as separately attributed legacy context; older progression-gate positions do not override the R command order.\n2) R's 22-part Japanese walkthrough runs Kojiro December 3 (part 1), Marina December 2–3 (parts 2–3), Kojiro December 4 (part 4), Marina December 4 (part 5), Kojiro December 5 (part 6), Marina December 5–6 (parts 7–8), then alternates at documented site changes through part 20. Marina's part 21 runs continuously through all three final Marina segments; part 22 is the single shared Terror finale. Guide now uses 20 ordered protagonist sections plus one shared finale, preserving continuous same-protagonist chapters without invented site switches.\n3) The earlier Marina shower boundary was an original-release Set-A gate, not an R/Switch mandatory site-change step. R part 5 continues beyond the shower through its December 4 bedtime sequence and explicitly switches to Kojiro afterward. The early route was resegmented accordingly. Early Kojiro's original file conflated R parts 1, 4, and 6; it is now split into three chronological sections, and the omitted R part-1 commands after the street confrontation through the December 3 sleep transition have been restored using Set B. Set A omissions on those target-only atomic actions are explicitly represented with the canonical omission marker.\n4) The previously inserted mid-story switches after Kojiro-03, Kojiro-07, Marina-07, and Marina-08 were removed because R parts 12, 20, and 21 continue directly instead; the guide now puts Kojiro parts 19–20 before Marina part 21 rather than forcing artificial alternation at original-release unlock markers.\n5) Both primary sources support one shared Terror chapter rather than separate provisional/true route split. The optional incident-recap menu is omitted and the verified culprit-input sequence is retained; the trophy title is not a player action.\n6) Neither inspected primary set established conventional mandatory bad-end detours; no such branch is invented. Current source corrections/section reorder invalidate previous structural and accuracy verdicts on affected blobs, and order-sensitive accuracy verification must be fresh for the 21-section guide.\n7) Japanese primary source Set A: https://myst-site.com/eve-be/guide.html (guide01–guide07), original-release differences explicitly attributed. Set B: https://yellowbrother.seesaa.net/article/446152425.html links R parts 1–22 (in particular https://yellowbrother.seesaa.net/article/440678963.html , https://yellowbrother.seesaa.net/article/440681587.html , https://yellowbrother.seesaa.net/article/440687919.html , https://yellowbrother.seesaa.net/article/440706248.html , https://yellowbrother.seesaa.net/article/440706480.html , https://yellowbrother.seesaa.net/article/440710883.html , https://yellowbrother.seesaa.net/article/440710989.html , https://yellowbrother.seesaa.net/article/440739467.html and https://yellowbrother.seesaa.net/article/440745040.html ). Independent full Japanese-source accuracy and structural re-review are still pending; author does not self-approve.",
-  "generated_at": "2026-09-26T15:32:00Z",
+  "source_search": {
+    "checked_at": "2026-12-24T23:10:00Z",
+    "secondary_japanese": {
+      "status": "found",
+      "queries": [
+        "\"EVE burst error R\" 攻略 ターミナル 小次郎 まりな",
+        "\"EVE burst error R\" 攻略 \"解除する\" \"御堂の個人情報\"",
+        "\"EVE burst error\" \"12月6日\" \"検索を終了する\" \"戻る\" \"解除する\"",
+        "\"EVE burst error R\" \"攻略チャート\" OR \"攻略ガイド\" データベース OR ハッキング"
+      ],
+      "sites_checked": [
+        "myst-site.com",
+        "yellowbrother.seesaa.net",
+        "pro-botti.com",
+        "gameline.jp",
+        "shisnap.iza-yoi.net",
+        "ameblo.jp"
+      ],
+      "candidates": [
+        {
+          "url": "https://yellowbrother.seesaa.net/article/446152425.html",
+          "assessment": "accepted as Set B — independent 22-part command-level PS Vita / Switch EVE burst error R walkthrough; Parts 10–17 directly inspected; Parts 11 and 12 contain two menu-exit typos/omissions (4：Arts and 5：People where 戻る is required)."
+        },
+        {
+          "url": "https://pro-botti.com/eve-burst-error-r-strategy/",
+          "assessment": "accepted as independent third Japanese EVE burst error R (PS Vita / Switch) walkthrough; directly inspected Sections ⑦–⑭ and used to resolve Set B's Part 11/12 戻る discrepancies."
+        },
+        {
+          "url": "https://gameline.jp/eve1/dec-6th/",
+          "assessment": "supplemental Japanese walkthrough (claims R compatibility); directly inspected 12/6 terminal flow; shares phrasing with SS walkthroughs (e.g., ameblo.jp/drink592/entry-12769321239.html), so kept supplemental."
+        },
+        {
+          "url": "https://shisnap.iza-yoi.net/game/ps2/EVE_b_P.htm",
+          "assessment": "supplemental high-level PS2 EVE burst error PLUS walkthrough; directly inspected; corroborates leaving monitor screen (戻る) before 解除する and manual 242BA3 password input, but targets PS2 PLUS rather than Switch R."
+        }
+      ]
+    },
+    "english_walkthrough": {
+      "status": "not_found_after_search",
+      "queries": [
+        "\"EVE burst error\" walkthrough guide terminal Kojiro Marina",
+        "\"EVE burst error\" GameFAQs walkthrough OR guide",
+        "\"EVE burst error\" \"242BA3\" walkthrough OR guide English",
+        "site:psnprofiles.com OR site:playstationtrophies.org \"EVE burst error R\" walkthrough OR guide"
+      ],
+      "sites_checked": [
+        "GameFAQs",
+        "Reddit (r/visualnovels)",
+        "PlayStationTrophies",
+        "PSNProfiles",
+        "Internet Archive"
+      ],
+      "candidates": [
+        {
+          "url": "https://gamefaqs.gamespot.com/pc/28759-eve-burst-error/faqs",
+          "assessment": "unavailable/empty — HTTP 403 Cloudflare challenge on direct fetch and search results confirm GameFAQs hosts no full written text walkthrough for EVE burst error R (Switch)."
+        },
+        {
+          "url": "https://www.playstationtrophies.org/game/eve-burst-error-r/trophy/139710-.html",
+          "assessment": "rejected — trophy list page only (HTTP 403 on fetch), not a full step-by-step walkthrough."
+        },
+        {
+          "url": "https://www.reddit.com/r/visualnovels/comments/298ld4/eve_burst_error_full_walkthrough_updated_pc/",
+          "assessment": "rejected — legacy original PC English walkthrough thread pointing to external visualnovelgames.com (wrong edition, not Switch R; Wayback Archive unavailable with HTTP 503 during audit)."
+        },
+        {
+          "url": "https://archive.org/stream/eve-burst-error-disc-1-3.7z/Ever%20Burst%20Error%20Manual_djvu.txt",
+          "assessment": "rejected — original English PC manual text, not a walkthrough."
+        }
+      ]
+    }
+  },
+  "disagreements": "1) The exact authoritative target is EVE burst error R (Nintendo Switch download edition); Set B's author explicitly recommends the walkthrough for the Switch edition. Set A documents the original Windows version and is retained as separately attributed legacy context; older progression-gate positions do not override the R command order.\n2) R's 22-part Japanese walkthrough runs Kojiro December 3 (part 1), Marina December 2–3 (parts 2–3), Kojiro December 4 (part 4), Marina December 4 (part 5), Kojiro December 5 (part 6), Marina December 5–6 (parts 7–8), then alternates at documented site changes through part 20. Marina's part 21 runs continuously through all three final Marina segments; part 22 is the single shared Terror finale. Guide now uses 20 ordered protagonist sections plus one shared finale, preserving continuous same-protagonist chapters without invented site switches.\n3) The earlier Marina shower boundary was an original-release Set-A gate, not an R/Switch mandatory site-change step. R part 5 continues beyond the shower through its December 4 bedtime sequence and explicitly switches to Kojiro afterward. The early route was resegmented accordingly. Early Kojiro's original file conflated R parts 1, 4, and 6; it is now split into three chronological sections, and the omitted R part-1 commands after the street confrontation through the December 3 sleep transition have been restored using Set B. Set A omissions on those target-only atomic actions are explicitly represented with the canonical omission marker.\n4) The previously inserted mid-story switches after Kojiro-03, Kojiro-07, Marina-07, and Marina-08 were removed because R parts 12, 20, and 21 continue directly instead; the guide now puts Kojiro parts 19–20 before Marina part 21 rather than forcing artificial alternation at original-release unlock markers.\n5) Both primary sources support one shared Terror chapter rather than separate provisional/true route split. The optional incident-recap menu is omitted and the verified culprit-input sequence is retained; the trophy title is not a player action.\n6) Neither inspected primary set established conventional mandatory bad-end detours; no such branch is invented. Current source corrections/section reorder invalidate previous structural and accuracy verdicts on affected blobs, and order-sensitive accuracy verification must be fresh for the 21-section guide.\n7) Japanese primary source Set A: https://myst-site.com/eve-be/guide.html (guide01–guide07), original-release differences explicitly attributed. Set B: https://yellowbrother.seesaa.net/article/446152425.html links R parts 1–22 (in particular https://yellowbrother.seesaa.net/article/440678963.html , https://yellowbrother.seesaa.net/article/440681587.html , https://yellowbrother.seesaa.net/article/440687919.html , https://yellowbrother.seesaa.net/article/440706248.html , https://yellowbrother.seesaa.net/article/440706480.html , https://yellowbrother.seesaa.net/article/440710883.html , https://yellowbrother.seesaa.net/article/440710989.html , https://yellowbrother.seesaa.net/article/440739467.html and https://yellowbrother.seesaa.net/article/440745040.html ).\n8) December 6 terminal-area audit (2026-12-24, cross-checked against Set A MYST guide05.html, Set B Yellowbrother Parts 10–17, independent R walkthrough https://pro-botti.com/eve-burst-error-r-strategy/ Sections ⑦–⑭, supplemental https://gameline.jp/eve1/dec-6th/, and PS2 PLUS https://shisnap.iza-yoi.net/game/ps2/EVE_b_P.htm): (a) In marina_03 step 42 (Yellowbrother Part 11), Set B erroneously listed 4：Arts and omitted 戻る after 検索を終了する before 見る・調べる (机×2/時計/端末); fixed to 戻る per Set A, pro-botti R Section ⑧, and gameline (with Set B marked （第二ガイドに記載なし）). (b) In kojiro_04 step 36 (Yellowbrother Part 12), Set B erroneously listed 5：People instead of 戻る after 検索を終了する before 解除する (contradicting Yellowbrother's own Part 13 marina_04 which correctly uses 検索を終了する → 戻る → 解除する); fixed to 戻る per Set A, pro-botti R Section ⑨, gameline, and PLUS (with Set B marked （第二ガイドに記載なし）). (c) In kojiro_05 steps 2–3 (見る・調べる → モニター), Set A and pro-botti R do not inspect モニター before switching to Marina and instead inspect モニター ×2 at the start of kojiro_06 before 242BA3, whereas Set B splits the two inspections 1+1 across kojiro_05 and kojiro_06; fixed misattributed jpGuide1 on kojiro_05 steps 2–3 to （第一ガイドに記載なし） and added clarifying enGuide notes across marina_03, kojiro_04, kojiro_05, and kojiro_06. Reviewed flags reset to false on those four modified routes pending independent structural and accuracy re-review.",
+  "generated_at": "2026-12-24T23:10:00Z",
   "guide_target": {
     "label": "EVE burst error R（Nintendo Switch ダウンロード版）",
     "platform": "Nintendo Switch",

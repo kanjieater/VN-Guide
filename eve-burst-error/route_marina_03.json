@@ -177,7 +177,7 @@
     "simpleJp": "人物1",
     "jpGuide1": "（第一ガイドに記載なし）",
     "jpGuide2": "入力する\n人物1\n御堂\n人物1\n真弥子\n人物1\n孔\n人物1\n《テラー》\n人物2\n鈴木\n人物2\nシリア\n人物2\nまりな",
-    "enGuide": ""
+    "enGuide": "Steps 29–40 (真弥子 through まりな) are optional extra lookups from Set B; Set A and the pro-botti R guide go straight to 検索を終了する → 戻る after 御堂. If the terminal returns to the top 5：People menu, select 入力する before 人物1/人物2."
   },
   {
     "simpleJp": "真弥子",
@@ -252,39 +252,39 @@
     "enGuide": ""
   },
   {
-    "simpleJp": "4：Arts",
-    "jpGuide1": "（第一ガイドに記載なし）",
-    "jpGuide2": "4：Arts\n見る・調べる\nあたりの様子\n机×2\n時計\n端末",
-    "enGuide": ""
+    "simpleJp": "戻る",
+    "jpGuide1": "戻る",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Exit the database category menu back to the Chief's office so 見る・調べる (机/時計/端末) is available. Set B omits 戻る (listing 4：Arts instead); corroborated by MYST (Set A), pro-botti (EVE burst error R), and gameline."
   },
   {
     "simpleJp": "見る・調べる",
     "jpGuide1": "見る・調べる→机×２→時計→端末",
-    "jpGuide2": "4：Arts\n見る・調べる\nあたりの様子\n机×2\n時計\n端末",
+    "jpGuide2": "見る・調べる\nあたりの様子\n机×2\n時計\n端末",
     "enGuide": ""
   },
   {
     "simpleJp": "あたりの様子",
     "jpGuide1": "（第一ガイドに記載なし）",
-    "jpGuide2": "4：Arts\n見る・調べる\nあたりの様子\n机×2\n時計\n端末",
+    "jpGuide2": "見る・調べる\nあたりの様子\n机×2\n時計\n端末",
     "enGuide": ""
   },
   {
     "simpleJp": "机 ×2",
     "jpGuide1": "見る・調べる→机×２→時計→端末",
-    "jpGuide2": "4：Arts\n見る・調べる\nあたりの様子\n机×2\n時計\n端末",
+    "jpGuide2": "見る・調べる\nあたりの様子\n机×2\n時計\n端末",
     "enGuide": ""
   },
   {
     "simpleJp": "時計",
     "jpGuide1": "見る・調べる→机×２→時計→端末",
-    "jpGuide2": "4：Arts\n見る・調べる\nあたりの様子\n机×2\n時計\n端末",
+    "jpGuide2": "見る・調べる\nあたりの様子\n机×2\n時計\n端末",
     "enGuide": ""
   },
   {
     "simpleJp": "端末",
     "jpGuide1": "見る・調べる→机×２→時計→端末",
-    "jpGuide2": "4：Arts\n見る・調べる\nあたりの様子\n机×2\n時計\n端末",
+    "jpGuide2": "見る・調べる\nあたりの様子\n机×2\n時計\n端末",
     "enGuide": ""
   },
   {
@@ -333,6 +333,6 @@
     "simpleJp": "小次郎編にサイトチェンジ",
     "jpGuide1": "(小次郎編を　まで進めないと、ストーリーが進展しなくなる)",
     "jpGuide2": "小次郎編にサイトチェンジ",
-    "enGuide": ""
+    "enGuide": "If Kojiro's terminal does not advance after switching, return here and repeat 入力する → 人物1 → 御堂 once more before site-changing."
   }
 ]

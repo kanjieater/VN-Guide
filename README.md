@@ -55,3 +55,15 @@ bun run test:coverage
 Tests are use-case driven. Bun's native `--parallel` mode gives every test file a fresh global while scheduling files across CPU cores; independent tests within a file may additionally run concurrently with a maximum concurrency of 20. They exercise reader resume/navigation, route transitions, spoiler behavior, bad-end/load handling, flowchart preview/commit and zoom interactions, detailed sidecar topology, landing-page progress filtering, and deterministic generation.
 
 CI reports whole-code coverage and enforces **100% changed-line coverage** for production application/generator modules. The gate discovers production `.js`/`.mjs` files dynamically; only explicit CI/test entrypoints are excluded, so a newly added runtime module cannot silently bypass coverage.
+
+## License
+
+The original software, tooling, templates, and agent instructions in VN Guide are licensed under the [MIT License](LICENSE).
+
+Original guide content and structured walkthrough data (including guide.json, catalog.json, research.json, route data and guide entries in games.json) are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), to the extent that copyright or related rights exist and are held by the contributors. Generated outputs retain the applicable licenses of their constituent material.
+
+Anyone is welcome to use, modify, redistribute, and integrate the guides into other projects, including commercial applications. Attribution is appreciated but not required for CC0 content.
+
+Third-party artwork, game text, and other copyrighted source material remain the property of their respective rights holders and are not covered by these licenses.
+
+By contributing, you agree to make your contributions available under the applicable license. Contributions must not include third-party material that you do not have the right to submit.

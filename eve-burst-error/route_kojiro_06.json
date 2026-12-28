@@ -9,13 +9,13 @@
     "simpleJp": "モニター",
     "jpGuide1": "見る・調べる→モニター×２",
     "jpGuide2": "見る・調べる\nモニター\n2\n4\n2\nB\nA\n3",
-    "enGuide": ""
+    "enGuide": "If you skipped inspecting モニター at the end of kojiro_05 (as in Set A and the pro-botti R guide), inspect モニター ×2 until the password input prompt opens."
   },
   {
     "simpleJp": "2",
     "jpGuide1": "入力→242BA3",
     "jpGuide2": "見る・調べる\nモニター\n2\n4\n2\nB\nA\n3",
-    "enGuide": ""
+    "enGuide": "Input the Level-7 password 242BA3 one character at a time (2 → 4 → 2 → B → A → 3)."
   },
   {
     "simpleJp": "4",

@@ -201,25 +201,25 @@
     "simpleJp": "御堂 ×2",
     "jpGuide1": "入力する→人物１→御堂\n（第一ガイドに記載なし）",
     "jpGuide2": "入力する\n人物1\n御堂×2\n孔",
-    "enGuide": ""
+    "enGuide": "Repeat 御堂 twice (if an event returns to the top 5：People menu, select 入力する → 人物1 again)."
   },
   {
     "simpleJp": "孔",
     "jpGuide1": "（第一ガイドに記載なし）",
     "jpGuide2": "入力する\n人物1\n御堂×2\n孔",
-    "enGuide": ""
+    "enGuide": "Optional Set-B re-check (Set A and the pro-botti R guide go straight to 検索を終了する → 戻る after 御堂)."
   },
   {
     "simpleJp": "検索を終了する",
     "jpGuide1": "検索を終了する / 戻る",
-    "jpGuide2": "検索を終了する\n5：People",
+    "jpGuide2": "検索を終了する",
     "enGuide": ""
   },
   {
-    "simpleJp": "5：People",
-    "jpGuide1": "（第一ガイドに記載なし）",
-    "jpGuide2": "検索を終了する\n5：People",
-    "enGuide": ""
+    "simpleJp": "戻る",
+    "jpGuide1": "検索を終了する / 戻る",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Exit the database category menu back to the terminal screen so 解除する becomes available. Set B mistakenly prints 5：People instead of 戻る here; corroborated by MYST (Set A), pro-botti (EVE burst error R), gameline, and PLUS."
   },
   {
     "simpleJp": "解除する",
@@ -231,12 +231,12 @@
     "simpleJp": "御堂の個人情報 ×2",
     "jpGuide1": "解除する→御堂の個人情報\n（第一ガイドに記載なし）",
     "jpGuide2": "解除する\n御堂の個人情報×2",
-    "enGuide": ""
+    "enGuide": "Both R guides (Set B and pro-botti) select 御堂の個人情報 twice here before switching to Marina (Set A selects once)."
   },
   {
     "simpleJp": "まりな編にサイトチェンジ",
     "jpGuide1": "(まりな編を　まで進めないと、ストーリーが進展しなくなる)",
     "jpGuide2": "まりな編にサイトチェンジ",
-    "enGuide": ""
+    "enGuide": "If Marina's terminal does not advance after switching, return here and repeat 解除する → 御堂の個人情報 once more before site-changing."
   }
 ]

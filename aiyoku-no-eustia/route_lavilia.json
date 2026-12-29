@@ -1,0 +1,32 @@
+[
+  {
+    "simpleJp": "セーブ3にロード",
+    "jpGuide1": "セーブ３から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "やはりそんなことはできない",
+    "jpGuide1": "やはりそんなことはできない",
+    "jpGuide2": "やはりそんなことはできない",
+    "enGuide": "Turns down Colette's wish. The story stays in the saint's episode."
+  },
+  {
+    "simpleJp": "セーブ4",
+    "jpGuide1": "【セーブ４】",
+    "jpGuide2": "◆セーブ04",
+    "enGuide": "Save in a fresh slot before the next choice."
+  },
+  {
+    "simpleJp": "俺は二人を信じている",
+    "jpGuide1": "俺は二人を信じている",
+    "jpGuide2": "俺は二人を信じている",
+    "enGuide": "Takes Lavilia's ending. The other choice, 俺も完全に信じたわけじゃない, goes on to Licia's episode."
+  },
+  {
+    "simpleJp": "ラヴィリアEND",
+    "jpGuide1": "ラヴィリア ＥＮＤ",
+    "jpGuide2": "ラヴィリアEND",
+    "enGuide": "No more choices."
+  }
+]

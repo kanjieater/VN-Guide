@@ -1,0 +1,44 @@
+[
+  {
+    "simpleJp": "セーブ4にロード",
+    "jpGuide1": "セーブ４から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "俺も完全に信じたわけじゃない",
+    "jpGuide1": "俺も完全に信じたわけじゃない",
+    "jpGuide2": "俺も完全に信じたわけじゃない",
+    "enGuide": "Turns down Colette and Lavilia and goes on to Licia's episode."
+  },
+  {
+    "simpleJp": "髪を拭いてやる",
+    "jpGuide1": "髪を拭いてやる",
+    "jpGuide2": "髪を拭いてやる",
+    "enGuide": "Licia point. The other choice, 手拭きを渡す, gives none."
+  },
+  {
+    "simpleJp": "リシアに申し訳なく思った",
+    "jpGuide1": "リシアに申し訳なく思った",
+    "jpGuide2": "リシアに申し訳なく思った",
+    "enGuide": "Licia point. The other choice, 冷静になって欲しかった, gives none. One point is enough for the next choice to appear; taking both is safest."
+  },
+  {
+    "simpleJp": "セーブ5",
+    "jpGuide1": "【セーブ５】",
+    "jpGuide2": "◆セーブ05",
+    "enGuide": "Save in a fresh slot before the next choice."
+  },
+  {
+    "simpleJp": "弱さも含めて受け入れてやる",
+    "jpGuide1": "弱さも含めて受け入れてやる",
+    "jpGuide2": "弱さも含めて受け入れてやる",
+    "enGuide": "Takes Licia's ending. Two other walkthroughs write this choice as 弱さを含めて受け入れてやる, so look for the one that starts with 弱さ. The other choice, リシアの願いを受け入れることはできない, goes on to Tia's ending."
+  },
+  {
+    "simpleJp": "リシアEND",
+    "jpGuide1": "リシア ＥＮＤ",
+    "jpGuide2": "リシアEND",
+    "enGuide": "No more choices."
+  }
+]

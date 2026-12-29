@@ -1,0 +1,26 @@
+[
+  {
+    "simpleJp": "セーブ5にロード",
+    "jpGuide1": "セーブ５から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "リシアの願いを受け入れることはできない",
+    "jpGuide1": "リシアの願いを受け入れることはできない",
+    "jpGuide2": "リシアの願いを受け入れることはできない",
+    "enGuide": "Turns down Licia's wish. From here the story goes to its end."
+  },
+  {
+    "simpleJp": "ジークの肩を持つ",
+    "jpGuide1": "ジークの肩を持つ",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "The other choice is 正直に答える. Neither affects the ending."
+  },
+  {
+    "simpleJp": "ユースティアEND",
+    "jpGuide1": "ユースティア ＥＮＤ",
+    "jpGuide2": "ティアEND",
+    "enGuide": "The end of the story."
+  }
+]

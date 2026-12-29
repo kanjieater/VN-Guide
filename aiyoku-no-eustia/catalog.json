@@ -1,0 +1,19 @@
+{
+  "vndb_id": "v3770",
+  "title": "Aiyoku no Eustia",
+  "alttitle": "穢翼のユースティア",
+  "cover_url": "https://t.vndb.org/cv/91/91691.jpg",
+  "cover_selection": {
+    "aspect": "portrait",
+    "source": "VNDB release r7224, package front (2057x2890)",
+    "verification_url": "https://vndb.org/r7224",
+    "reason": "Package front of the exact target release, portrait."
+  },
+  "added_at": "2026-12-26T23:08:31Z",
+  "guide_target": {
+    "label": "穢翼のユースティア 初回版（2011年4月28日）",
+    "platform": "Windows",
+    "url": "https://vndb.org/r7224"
+  },
+  "guide_target_origin": "automatic"
+}

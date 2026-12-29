@@ -1,0 +1,32 @@
+[
+  {
+    "simpleJp": "セーブ2にロード",
+    "jpGuide1": "セーブ２から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "それでも、エリスはエリスの道を歩むべきだ",
+    "jpGuide1": "それでも、エリスはエリスの道を歩むべきだ",
+    "jpGuide2": "それでも、エリスはエリスの道を歩むべきだ",
+    "enGuide": "Turns down Eris and goes on to the saint's episode."
+  },
+  {
+    "simpleJp": "セーブ3",
+    "jpGuide1": "【セーブ３】",
+    "jpGuide2": "◆セーブ03",
+    "enGuide": "Save in a fresh slot before the next choice."
+  },
+  {
+    "simpleJp": "コレットの願いを聞き入れる",
+    "jpGuide1": "コレットの願いを聞き入れる",
+    "jpGuide2": "コレットの願いを聞き入れる",
+    "enGuide": "Takes Colette's ending. The other choice, やはりそんなことはできない, keeps the story going."
+  },
+  {
+    "simpleJp": "コレットEND",
+    "jpGuide1": "コレット ＥＮＤ",
+    "jpGuide2": "コレットEND",
+    "enGuide": "No more choices."
+  }
+]

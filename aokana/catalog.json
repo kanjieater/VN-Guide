@@ -1,0 +1,19 @@
+{
+  "vndb_id": "v12849",
+  "title": "Ao no Kanata no Four Rhythm",
+  "alttitle": "蒼の彼方のフォーリズム",
+  "cover_url": "https://t.vndb.org/cv/91/87191.jpg",
+  "cover_selection": {
+    "aspect": "portrait",
+    "source": "VNDB release r54624, package front (584x952)",
+    "verification_url": "https://vndb.org/r54624",
+    "reason": "Package front of the exact target release, portrait."
+  },
+  "added_at": "2026-12-29T00:09:44Z",
+  "guide_target": {
+    "label": "蒼の彼方のフォーリズム for Nintendo Switch 通常版（2018年3月29日）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r54624"
+  },
+  "guide_target_origin": "automatic"
+}

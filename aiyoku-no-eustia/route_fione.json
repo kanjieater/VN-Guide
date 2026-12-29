@@ -1,0 +1,56 @@
+[
+  {
+    "simpleJp": "機嫌を取る",
+    "jpGuide1": "機嫌を取る",
+    "jpGuide2": "機嫌を取る",
+    "enGuide": "The other choice is 機嫌を取らない. Neither affects the routes."
+  },
+  {
+    "simpleJp": "別の方法を考える",
+    "jpGuide1": "別の方法を考える",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "The other choice is 戦う. Neither affects the routes."
+  },
+  {
+    "simpleJp": "だが、ティアは嘘をついていないだろう",
+    "jpGuide1": "だが、ティアは嘘をついていないだろう",
+    "jpGuide2": "だが、ティアは嘘はついてないだろう",
+    "enGuide": "The other choice is やはり、ティアには騙されたのかもしれない. Neither affects the routes."
+  },
+  {
+    "simpleJp": "この場でフィオネに見せるべきだ",
+    "jpGuide1": "この場でフィオネに見せるべきだ",
+    "jpGuide2": "この場でフィオネに見せるべきだ",
+    "enGuide": "Fione's points: she needs two of these three. Fione point. The other choice, 先にジークに見せるために持ち帰るべきだ, gives none."
+  },
+  {
+    "simpleJp": "フィオネとやってる仕事だ。このまま二人で行けばいい",
+    "jpGuide1": "フィオネとやってる仕事だ。このまま二人で行けばいい",
+    "jpGuide2": "フィオネとやってる仕事だ。このまま二人で行けばいい",
+    "enGuide": "Fione point. The other choice, エリスの部屋に一人で行った方が良さそうだ, gives none."
+  },
+  {
+    "simpleJp": "きっぱり違うと言っておこう",
+    "jpGuide1": "きっぱり違うと言っておこう",
+    "jpGuide2": "きっぱり違うと言っておこう",
+    "enGuide": "Fione point. The other choice, 似たようなものだと言った方が話は早いだろう, gives none."
+  },
+  {
+    "simpleJp": "セーブ1",
+    "jpGuide1": "【セーブ１】",
+    "jpGuide2": "◆セーブ01",
+    "enGuide": "Save in a fresh slot here. The next choice only appears with two Fione points or more; without them the game goes straight on to Eris's episode."
+  },
+  {
+    "simpleJp": "フィオネの手を、家族の血で濡らすわけにはいかない",
+    "jpGuide1": "フィオネの手を、家族の血で濡らすわけにはいかない",
+    "jpGuide2": "フィオネの手を、家族の血で濡らすわけにはいかない",
+    "enGuide": "Takes Fione's ending. The other choice, フィオネが決着を着けるべきだ, goes on to Eris's episode."
+  },
+  {
+    "simpleJp": "フィオネEND",
+    "jpGuide1": "フィオネ ＥＮＤ",
+    "jpGuide2": "フィオネEND",
+    "enGuide": "No more choices."
+  }
+]

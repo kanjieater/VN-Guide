@@ -1,0 +1,172 @@
+{
+  "title": "Aiyoku no Eustia",
+  "vndb_id": "v3770",
+  "guide_target": {
+    "label": "穢翼のユースティア 初回版（2011年4月28日）",
+    "platform": "Windows",
+    "url": "https://vndb.org/r7224"
+  },
+  "verification_tier": "dual_verified",
+  "routes": [
+    {
+      "id": "fione",
+      "title": "フィオネルート",
+      "portrait": "https://t.vndb.org/ch/35/149535.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "A picks 別の方法を考える at the second choice; B picks 戦う. The desertrain flag table gives both the same next choice and no points. The route follows A."
+    },
+    {
+      "id": "eris",
+      "title": "エリスルート",
+      "portrait": "https://t.vndb.org/ch/33/149533.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "The PC release has one more choice after the route begins (眼鏡は外した方が…… or 意外と大胆だな). It changes only which CG is shown."
+    },
+    {
+      "id": "colette",
+      "title": "コレットルート",
+      "portrait": "https://t.vndb.org/ch/38/149538.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "Colette is the saint, 聖女イレーヌ. The desertrain and XNEO guides list her route under that name."
+    },
+    {
+      "id": "lavilia",
+      "title": "ラヴィリアルート",
+      "portrait": "https://t.vndb.org/ch/43/149543.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": ""
+    },
+    {
+      "id": "licia",
+      "title": "リシアルート",
+      "portrait": "https://t.vndb.org/ch/36/149536.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "The choice that takes this route is written as 弱さも in A and B, and as 弱さを in desertrain and XNEO. See disagreements."
+    },
+    {
+      "id": "tia",
+      "title": "ユースティアルート",
+      "portrait": "https://t.vndb.org/ch/34/149534.jpg",
+      "prerequisites": [],
+      "is_true_ending": true,
+      "notes": "The end of the whole story, reached by turning down every other heroine. No other ending has to be seen first. A picks ジークの肩を持つ at the last choice; B picks 正直に答える. The desertrain table gives both the same result."
+    }
+  ],
+  "recommended_order": [
+    "fione",
+    "eris",
+    "colette",
+    "lavilia",
+    "licia",
+    "tia"
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://sagaoz.net/foolmaker/game/a/eustia.html",
+      "title": "穢翼のユースティア 攻略 by 愚者の館（アーカイブ）",
+      "language": "ja",
+      "notes": "Complete choice walkthrough of the 2011 Windows release, dated 2011/04/30, credited to mon. Covers all six endings with five saves. Read directly. The route order, saves and choices here follow it."
+    },
+    {
+      "set": "B",
+      "url": "https://seiya-saiga.com/game/august/eustia.html",
+      "title": "誠也の部屋【穢翼のユースティア 攻略】",
+      "language": "ja",
+      "notes": "Complete choice walkthrough of the Windows release. Covers all six endings with the same five saves. Read directly. It plays Tia's route first and loads back for the others, picks 戦う and 正直に答える where A picks the other choice, and writes one choice slightly differently (嘘はついてない)."
+    },
+    {
+      "url": "http://desertrain.sakura.ne.jp/kouryaku/2011/august_aiyoku/chart.html",
+      "title": "穢翼のユースティア・攻略",
+      "language": "ja",
+      "notes": "Third Japanese source for the Windows release. Read directly. Its table lists both options for all 17 choices with their points and next choice, showing the point requirements (フィオネ 2, エリス 1) and which choices have no effect."
+    },
+    {
+      "url": "https://xneo.jp/eustia/",
+      "title": "穢翼のユースティア Angel's blessing完全攻略",
+      "language": "ja",
+      "notes": "PS Vita release, not the target. Read directly. Lists the same story choices for each ending and is used only as a cross-check."
+    },
+    {
+      "url": "https://kannagi35.com/content/aiyoku-no-eustia-walkthrough",
+      "title": "巫-KANNAGI- 穢翼のユースティア 攻略",
+      "language": "ja",
+      "notes": "Another complete Japanese walkthrough of the 2011 Windows release. Read directly. Recommends the same route order and writes Licia's choice as 弱さも含めて受け入れてやる, like A and B."
+    }
+  ],
+  "source_search": {
+    "checked_at": "2026-12-29T00:09:44Z",
+    "secondary_japanese": {
+      "status": "found",
+      "queries": [
+        "穢翼のユースティア 攻略 選択肢 \"弱さを含めて受け入れてやる\" OR \"弱さも含めて受け入れてやる\"",
+        "穢翼のユースティア 攻略 チャート リシア 髪を拭いてやる リシアに申し訳なく思った 弱さ 受け入れてやる"
+      ],
+      "sites_checked": [
+        "愚者の館（アーカイブ）",
+        "誠也の部屋",
+        "desertrain",
+        "XNEO",
+        "巫-KANNAGI-"
+      ],
+      "candidates": [
+        {
+          "url": "https://seiya-saiga.com/game/august/eustia.html",
+          "assessment": "Accepted as B. Its own route order, different neutral choices and a different wording of one choice show it is not a copy of A."
+        },
+        {
+          "url": "http://desertrain.sakura.ne.jp/kouryaku/2011/august_aiyoku/chart.html",
+          "assessment": "Accepted as a third source. Has its own flag table."
+        },
+        {
+          "url": "https://xneo.jp/eustia/",
+          "assessment": "Vita release. Cross-check only."
+        },
+        {
+          "url": "https://kannagi35.com/content/aiyoku-no-eustia-walkthrough",
+          "assessment": "Complete. Supplementary, since A and B already cover every choice point."
+        }
+      ]
+    },
+    "english_walkthrough": {
+      "status": "found",
+      "queries": [
+        "Aiyoku no Eustia walkthrough route guide choices Fione Eris Colette Lavria Licia",
+        "Aiyoku no Eustia GameFAQs guide walkthrough choices endings",
+        "Aiyoku no Eustia walkthrough choices Fione Eris Colette Lavria Licia Tia route guide English",
+        "\"Aiyoku no Eustia\" OR \"Eustia of the Tarnished Wings\" walkthrough choices guide GameFAQs"
+      ],
+      "sites_checked": [
+        "GameFAQs (refused the request, 403)",
+        "Game Guide Website",
+        "Otaku Lair",
+        "Steam (the store has no such game)"
+      ],
+      "candidates": [
+        {
+          "url": "https://sites.google.com/view/rvisualnovels-recs/categories/fantasy/aiyoku-no-eustia",
+          "assessment": "Read directly. A recommendation page that calls the game mostly linear with routes branching by chapter. No choice list."
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/pc/990837-aiyoku-no-eustia/faqs/81111",
+          "assessment": "Not read: the site refused the request (403). Search results show a finished guide by EinTheVariance, updated 2024-01-28. The excerpts use the same save marks and the same choice (Fight) as B, so it may be based on B. Not counted."
+        },
+        {
+          "url": "https://www.gameguidewebsite.com/post/sydysdy.html",
+          "assessment": "Read directly. Covers all six endings with five saves, and agrees on every choice that decides an ending. Dated 2026-04-22. It names no source and makes the same two neutral choices as B, so its independence is not shown. Supplementary, not counted."
+        },
+        {
+          "url": "https://www.otakulair.com/games/aiyoku-no-eustia/",
+          "assessment": "Read directly. No walkthrough of its own, only a link to B."
+        }
+      ]
+    }
+  },
+  "disagreements": "1) Second choice: A picks 別の方法を考える, B picks 戦う. The desertrain table shows neither affects the routes. 2) Eris: desertrain's chart picks エリスは自由に生きていくべきだ, which gives no point; A and B pick それもまた道なのか. One point is enough, so both reach her ending. 3) Licia: A and B write 弱さも含めて受け入れてやる; KANNAGI agrees with them; desertrain and XNEO write 弱さを含めて受け入れてやる. This guide uses the text from A and B; it has not been checked in-game. 4) Last choice: A picks ジークの肩を持つ, B picks 正直に答える. The desertrain table shows neither affects the ending. B does not list a load before the heroine-to-heroine steps because it plays Tia's route first; those steps carry the omission placeholder. The target was chosen automatically: the walkthroughs were written for the 2011 Windows release, and no walkthrough was found for the later Switch and PS4 release. No bad endings are documented by any source.",
+  "generated_at": "2026-12-29T00:09:44Z"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "simpleJp": "セーブ1にロード",
+    "jpGuide1": "セーブ１から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "フィオネが決着を着けるべきだ",
+    "jpGuide1": "フィオネが決着を着けるべきだ",
+    "jpGuide2": "フィオネが決着を着けるべきだ",
+    "enGuide": "Turns down Fione and goes on to Eris's episode."
+  },
+  {
+    "simpleJp": "それもまた道なのか",
+    "jpGuide1": "それもまた道なのか",
+    "jpGuide2": "それもまた道なのか",
+    "enGuide": "Eris point. The other choice, エリスは自由に生きていくべきだ, gives none."
+  },
+  {
+    "simpleJp": "それでも殺さない",
+    "jpGuide1": "それでも殺さない",
+    "jpGuide2": "それでも殺さない",
+    "enGuide": "Eris point. The other choice, 楽にしてやる, gives none. One point is enough, so either of these two works; taking both is safest."
+  },
+  {
+    "simpleJp": "セーブ2",
+    "jpGuide1": "【セーブ２】",
+    "jpGuide2": "◆セーブ02",
+    "enGuide": "Save in a fresh slot here. The next choice only appears with an Eris point."
+  },
+  {
+    "simpleJp": "エリスとともに歩いていきたい",
+    "jpGuide1": "エリスとともに歩いていきたい",
+    "jpGuide2": "エリスとともに歩いていきたい",
+    "enGuide": "Takes Eris's ending. The other choice, それでも、エリスはエリスの道を歩むべきだ, goes on to Colette's episode."
+  },
+  {
+    "simpleJp": "眼鏡は外した方が……",
+    "jpGuide1": "★眼鏡は外した方が……",
+    "jpGuide2": "眼鏡は外した方が……(意外と大胆だな)",
+    "enGuide": "The other choice is 意外と大胆だな. Both lead to the same ending, and each shows a different version of the CG. Pick both for a full gallery."
+  },
+  {
+    "simpleJp": "エリスEND",
+    "jpGuide1": "エリス ＥＮＤ",
+    "jpGuide2": "エリスEND",
+    "enGuide": "No more choices."
+  }
+]

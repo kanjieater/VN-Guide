@@ -1,0 +1,82 @@
+{
+  "title": "Aiyoku no Eustia",
+  "vndb_id": "v3770",
+  "routes": [
+    {
+      "id": "fione",
+      "title": "フィオネルート",
+      "portrait": "https://t.vndb.org/ch/35/149535.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "eris",
+      "title": "エリスルート",
+      "portrait": "https://t.vndb.org/ch/33/149533.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "colette",
+      "title": "コレットルート",
+      "portrait": "https://t.vndb.org/ch/38/149538.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "lavilia",
+      "title": "ラヴィリアルート",
+      "portrait": "https://t.vndb.org/ch/43/149543.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "licia",
+      "title": "リシアルート",
+      "portrait": "https://t.vndb.org/ch/36/149536.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "tia",
+      "title": "ユースティアルート",
+      "portrait": "https://t.vndb.org/ch/34/149534.jpg",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://sagaoz.net/foolmaker/game/a/eustia.html",
+      "title": "穢翼のユースティア 攻略 by 愚者の館（アーカイブ）",
+      "language": "ja",
+      "notes": "Complete choice walkthrough of the 2011 Windows release, dated 2011/04/30, credited to mon. Covers all six endings with five saves. Read directly. The route order, saves and choices here follow it."
+    },
+    {
+      "set": "B",
+      "url": "https://seiya-saiga.com/game/august/eustia.html",
+      "title": "誠也の部屋【穢翼のユースティア 攻略】",
+      "language": "ja",
+      "notes": "Complete choice walkthrough of the Windows release. Covers all six endings with the same five saves. Read directly. It plays Tia's route first and loads back for the others, picks 戦う and 正直に答える where A picks the other choice, and writes one choice slightly differently (嘘はついてない)."
+    },
+    {
+      "url": "http://desertrain.sakura.ne.jp/kouryaku/2011/august_aiyoku/chart.html",
+      "title": "穢翼のユースティア・攻略",
+      "language": "ja",
+      "notes": "Third Japanese source for the Windows release. Read directly. Its table lists both options for all 17 choices with their points and next choice, showing the point requirements (フィオネ 2, エリス 1) and which choices have no effect."
+    },
+    {
+      "url": "https://xneo.jp/eustia/",
+      "title": "穢翼のユースティア Angel's blessing完全攻略",
+      "language": "ja",
+      "notes": "PS Vita release, not the target. Read directly. Lists the same story choices for each ending and is used only as a cross-check."
+    },
+    {
+      "url": "https://kannagi35.com/content/aiyoku-no-eustia-walkthrough",
+      "title": "巫-KANNAGI- 穢翼のユースティア 攻略",
+      "language": "ja",
+      "notes": "Another complete Japanese walkthrough of the 2011 Windows release. Read directly. Recommends the same route order and writes Licia's choice as 弱さも含めて受け入れてやる, like A and B."
+    }
+  ],
+  "generated_at": "2026-12-29T00:09:44Z",
+  "guide_target": {
+    "label": "穢翼のユースティア 初回版（2011年4月28日）",
+    "platform": "Windows",
+    "url": "https://vndb.org/r7224"
+  }
+}

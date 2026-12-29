@@ -1,0 +1,90 @@
+{
+  "title": "Ao no Kanata no Four Rhythm",
+  "vndb_id": "v12849",
+  "routes": [
+    {
+      "id": "asuka",
+      "title": "倉科明日香ルート",
+      "portrait": "https://t.vndb.org/ch/12/28112.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "mashiro",
+      "title": "有坂真白ルート",
+      "portrait": "https://t.vndb.org/ch/14/28114.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "rika",
+      "title": "市ノ瀬莉佳ルート",
+      "portrait": "https://t.vndb.org/ch/15/28115.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "misaki",
+      "title": "鳶沢みさきルート",
+      "portrait": "https://t.vndb.org/ch/13/28113.jpg",
+      "reviewed": false
+    },
+    {
+      "id": "final",
+      "title": "FINAL",
+      "portrait": "https://t.vndb.org/ch/12/28112.jpg",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://seiya-saiga.com/game/sprite/aokana.html",
+      "title": "誠也の部屋【蒼の彼方のフォーリズム 攻略】",
+      "language": "ja",
+      "notes": "Complete choice walkthrough with three saves. Written for the Windows release; the page says it also works for the Vita, PS4 and Switch versions. Read directly. The route order, saves and choices here follow it. It does not mention the normal ending."
+    },
+    {
+      "set": "B",
+      "url": "https://kannagi35.com/content/ao-no-kanata-no-four-rhythm-walkthrough",
+      "title": "巫-KANNAGI- 蒼の彼方のフォーリズム 全年齢版 攻略",
+      "language": "ja",
+      "notes": "Main page of Set B. Complete choice walkthrough of the all-ages versions, naming Nintendo Switch. Read directly. On its own it gives the choices needed for the four heroines, the normal ending and FINALE, with the episode of each choice. No saves. It has its own route order and accepts three options at the first choice."
+    },
+    {
+      "set": "B",
+      "url": "https://plaza.rakuten.co.jp/mizukinoko/diary/201602270000/",
+      "title": "みずきのこのブログ: Vita 蒼の彼方のフォーリズム 攻略",
+      "language": "ja",
+      "notes": "Second page of Set B, by another author, for the PS Vita version (2016/02/27, two days after release). Read directly. Used only for the save and load text and the lines that mark a finished route, which KANNAGI does not print. It gives the same choices as KANNAGI for the four heroines and the bad ending. Its first choice is 話しかける, where A picks 声をかける. It does not mention FINAL."
+    },
+    {
+      "url": "https://seiya-saiga.com/game/sprite/aokana_10thbox.html",
+      "title": "誠也の部屋【蒼の彼方のフォーリズム 10th Anniversary BOX 攻略】",
+      "language": "ja",
+      "notes": "Supplementary. By the author of A, for the 2025 Windows edition, not the target. Read directly. Lists the normal ending with a save of its own: ◆セーブ04から, ……好きにしろよ, ノーマルEND."
+    },
+    {
+      "url": "https://xneo.jp/aokana/",
+      "title": "蒼の彼方のフォーリズム完全攻略 (XNEO)",
+      "language": "ja",
+      "notes": "Third Japanese source, for Vita, PS4 and Switch. Read directly. Lists one full run for each heroine with the same choices as A. No saves and no normal ending."
+    },
+    {
+      "set": "E",
+      "url": "https://yattatachi.com/aokana-mashiro-arisaka-walkthrough",
+      "title": "Yatta-Tachi: Aokana walkthroughs",
+      "language": "en",
+      "notes": "English walkthrough based on the Nintendo Switch version, one page per heroine, all four read directly. Uses different common-route choices from A and B, so it is independent. Confirms the deciding choice for each heroine and the bad ending, which is on this page."
+    },
+    {
+      "url": "https://www.nookgaming.com/aokana-four-rhythms-across-the-blue-walkthrough-guide/",
+      "title": "NookGaming: Aokana walkthrough",
+      "language": "en",
+      "notes": "Supplementary. English PC release. Read directly. Same deciding choices for all four routes, the bad ending and the true ending. Eight of its nine common-route choices match A; the first, “Talk to her”, matches the Vita page of B. Not counted as independent."
+    }
+  ],
+  "generated_at": "2026-12-29T00:09:44Z",
+  "guide_target": {
+    "label": "蒼の彼方のフォーリズム for Nintendo Switch 通常版（2018年3月29日）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r54624"
+  }
+}

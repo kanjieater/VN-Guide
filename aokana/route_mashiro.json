@@ -1,0 +1,32 @@
+[
+  {
+    "simpleJp": "セーブ1にロード",
+    "jpGuide1": "◆セーブ01から",
+    "jpGuide2": "SAVE1より",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "いや、それはできない",
+    "jpGuide1": "いや、それはできない",
+    "jpGuide2": "いや、それはできない",
+    "enGuide": "“No, I can't do that” in the English release. Turns down Asuka's route."
+  },
+  {
+    "simpleJp": "セーブ2",
+    "jpGuide1": "◆セーブ02",
+    "jpGuide2": "※SAVE2",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "いっしょに続けたい",
+    "jpGuide1": "一緒に続けたい",
+    "jpGuide2": "いっしょに続けたい",
+    "enGuide": "“I want you to” in the English release. Takes Mashiro's route. Some walkthroughs write this choice as 一緒に続けたい."
+  },
+  {
+    "simpleJp": "真白END",
+    "jpGuide1": "真白END",
+    "jpGuide2": "「真白ルートクリア」",
+    "enGuide": "No more choices."
+  }
+]

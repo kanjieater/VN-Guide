@@ -1,0 +1,32 @@
+[
+  {
+    "simpleJp": "セーブ2にロード",
+    "jpGuide1": "◆セーブ02から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "好きにするといい",
+    "jpGuide1": "好きにするといい",
+    "jpGuide2": "好きにするといい",
+    "enGuide": "“You should do what you want” in the English release. Turns down Mashiro's route."
+  },
+  {
+    "simpleJp": "セーブ3",
+    "jpGuide1": "◆セーブ03",
+    "jpGuide2": "※SAVE3",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "俺でいいのなら……やります",
+    "jpGuide1": "俺でいいのなら……やります",
+    "jpGuide2": "俺でいいのなら……やります",
+    "enGuide": "“If you're fine with me, I'll do it” in the English release. Takes Rika's route."
+  },
+  {
+    "simpleJp": "莉佳END",
+    "jpGuide1": "莉佳END",
+    "jpGuide2": "「莉佳ルートクリア」",
+    "enGuide": "No more choices."
+  }
+]

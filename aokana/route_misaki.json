@@ -1,0 +1,52 @@
+[
+  {
+    "simpleJp": "セーブ3にロード",
+    "jpGuide1": "◆セーブ03から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "ごめんなさい、できません",
+    "jpGuide1": "ごめんなさい、できません",
+    "jpGuide2": "ごめんなさい、できません",
+    "enGuide": "“Sorry, I can't” in the English release. Turns down Rika's route."
+  },
+  {
+    "simpleJp": "セーブ4",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "※SAVE4",
+    "enGuide": ""
+  },
+  {
+    "simpleJp": "……好きにしろよ",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "……好きにしろよ",
+    "enGuide": "“Do what you want” in the English release. Takes no heroine's route. This ending has no pictures of its own and can be skipped.",
+    "badEndPath": "ノーマルエンド"
+  },
+  {
+    "simpleJp": "ノーマルエンド",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "ノーマルエンド",
+    "enGuide": "Also called 共通バッドエンド."
+  },
+  {
+    "simpleJp": "セーブ4にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "",
+    "isLoad": true
+  },
+  {
+    "simpleJp": "部活に来い！",
+    "jpGuide1": "部活に来い！",
+    "jpGuide2": "部活に来い!",
+    "enGuide": "“Come to practice!” in the English release. Takes Misaki's route."
+  },
+  {
+    "simpleJp": "みさきEND",
+    "jpGuide1": "みさきEND",
+    "jpGuide2": "「みさきルートクリア」",
+    "enGuide": "No more choices."
+  }
+]
